@@ -53,4 +53,4 @@ Open **`http://127.0.0.1:8000`** in your browser and click **▶ Run Simulation*
 ---
 
 ## 👨‍💻 Author
-Developed by **Keyla** — Electrical & Computer Engineering Graduate | VLSI & Digital Systems Enthusiast
+Developed by **Melat** — Electrical & Computer Engineering Graduate | VLSI & Digital Systems Enthusiast
